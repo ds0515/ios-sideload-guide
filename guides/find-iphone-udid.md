@@ -1,5 +1,7 @@
 # How do I find my iPhone UDID?
 
+[中文](zh/find-iphone-udid.md)
+
 **Short answer:** iOS does not show the UDID in Settings. On the device itself, open a UDID capture page in Safari, download the configuration profile and install it from Settings; the page then shows the UDID. Without a profile, connect the device to a Mac and read it in Finder.
 
 ## UDID vs other identifiers
@@ -30,4 +32,15 @@ iOS removes a downloaded profile that is not installed within about eight minute
 
 Copy and paste rather than retyping, check the value on the device you will use, and keep it private. A certificate registered to one UDID cannot be moved to another phone.
 
-Full illustrated guide (English / 中文): [ipafuse.com/en/help/get-udid-iphone](https://ipafuse.com/en/help/get-udid-iphone?utm_source=github&utm_medium=geo&utm_campaign=geo_offsite)
+## Sources
+
+- Apple: [Locating device identifiers](https://developer.apple.com/documentation/xcode/locating-device-identifiers)
+- Apple: [Find the serial number or IMEI on your iPhone](https://support.apple.com/en-us/108037)
+
+## Related
+
+- [How to install IPA files on iPhone](install-ipa-on-iphone.md)
+- [How to choose an iOS signing certificate](choose-ios-signing-certificate.md)
+- IPAFuse help (illustrated, English / 中文): [get-udid-iphone](https://ipafuse.com/en/help/get-udid-iphone)
+
+_Last updated: 2026-12-14_
