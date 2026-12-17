@@ -26,7 +26,7 @@
 ## 资料来源
 
 - Apple：[TN3125：代码签名内幕——描述文件](https://developer.apple.com/documentation/technotes/tn3125-inside-code-signing-provisioning-profiles)
-- Apple：[证书概览](https://developer.apple.com/support/certificates/)
+- Apple：[证书概览](https://developer.apple.com/help/account/certificates/certificates-overview)
 
 ## 相关帮助
 

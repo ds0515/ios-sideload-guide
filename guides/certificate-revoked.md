@@ -29,7 +29,7 @@ Apps signed with a free Apple Account are not "revoked" after 7 days; their prof
 
 ## Sources
 
-- Apple: [Certificates overview](https://developer.apple.com/support/certificates/)
+- Apple: [Certificates overview](https://developer.apple.com/help/account/certificates/certificates-overview)
 - Apple: [TN3125: Inside code signing: provisioning profiles](https://developer.apple.com/documentation/technotes/tn3125-inside-code-signing-provisioning-profiles)
 
 ## Related

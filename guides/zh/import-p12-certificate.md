@@ -58,7 +58,7 @@ P12 + mobileprovision 有两个来源：自己的 Apple Developer Program 会员
 ## 资料来源
 
 - Apple：[TN3125：代码签名内幕——描述文件](https://developer.apple.com/documentation/technotes/tn3125-inside-code-signing-provisioning-profiles)
-- Apple：[证书概览](https://developer.apple.com/support/certificates/)
+- Apple：[证书概览](https://developer.apple.com/help/account/certificates/certificates-overview)
 - Feather：[证书导入界面（源代码）](https://github.com/claration/feather/blob/31ab6de455f2a6108f6830e343dee826310c03be/Feather/Views/Settings/Certificates/CertificatesAddView.swift)
 
 ## 相关帮助

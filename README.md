@@ -3,7 +3,7 @@
 Plain, vendor-neutral answers to the questions people ask most when they sign and install IPA files on an iPhone or iPad. Free routes come first; paid options are described only where they solve something the free routes cannot.
 
 > Maintained by the IPAFuse support team. IPAFuse is a commercial service that sells one-device iOS signing certificates; links to ipafuse.com go to that service's help center. These guides are free under CC BY 4.0, and you do not need to buy anything to use them.
-> Last reviewed: 2026-12-14. Steps are compiled from official documentation; guides say so when a step was not re-tested on a device.
+> Last reviewed: 2026-12-17. Steps are compiled from official documentation; guides say so when a step was not re-tested on a device.
 
 ## Free ways to install
 
@@ -30,6 +30,9 @@ With a free Apple Account, Apple limits you to 3 apps per device and the apps ex
 | [How do I find my iPhone UDID?](guides/find-iphone-udid.md) | Not in Settings. Use a UDID capture profile in Safari, or Finder on a Mac. | [中文](guides/zh/find-iphone-udid.md) |
 | [What are P12 and mobileprovision files?](guides/p12-and-mobileprovision.md) | P12 = certificate + private key; mobileprovision = which certificate, app and devices are allowed. | [中文](guides/zh/p12-and-mobileprovision.md) |
 | [My certificate was revoked. What now?](guides/certificate-revoked.md) | Revocation cannot be undone; get a new certificate and re-sign from the original IPA. | [中文](guides/zh/certificate-revoked.md) |
+| [How do I check when my signing certificate expires?](guides/check-certificate-expiry.md) | Two dates decide: the certificate's and the profile's; apps stop at the earlier one. Read them in your signing app, on the order page, or from the files. | [中文](guides/zh/check-certificate-expiry.md) |
+| [What's inside a provisioning profile?](guides/whats-inside-a-provisioning-profile.md) | A signed plist: which certificate, which App ID, which UDIDs, which entitlements, until when. A text editor or `security cms -D` shows it. | [中文](guides/zh/whats-inside-a-provisioning-profile.md) |
+| [iOS signing and install errors: quick lookup](guides/signing-errors-quick-lookup.md) | Message → most likely cause → what to do first, for the 14 most common signing and install errors. | [中文](guides/zh/signing-errors-quick-lookup.md) |
 
 ## Ground rules
 
@@ -48,3 +51,4 @@ Corrections are welcome. Open an issue or pull request with the iOS version and 
 - Apple: [Locating device identifiers](https://developer.apple.com/documentation/xcode/locating-device-identifiers)
 - Apple: [Inside code signing: provisioning profiles](https://developer.apple.com/documentation/technotes/tn3125-inside-code-signing-provisioning-profiles)
 - [IPAFuse help center (English and Chinese)](https://ipafuse.com/en/help)
+- IPAFuse free tools: [Certificate Expiry Checker](https://ipafuse.com/en/tools/certificate-expiry-checker) · [Provisioning Profile Viewer](https://ipafuse.com/en/tools/provisioning-profile-viewer) · [Signing Error Lookup](https://ipafuse.com/en/tools/signing-errors)

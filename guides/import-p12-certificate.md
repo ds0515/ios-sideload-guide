@@ -58,7 +58,7 @@ A P12 + mobileprovision comes from either your own Apple Developer Program membe
 ## Sources
 
 - Apple: [TN3125: Inside code signing: provisioning profiles](https://developer.apple.com/documentation/technotes/tn3125-inside-code-signing-provisioning-profiles)
-- Apple: [Certificates overview](https://developer.apple.com/support/certificates/)
+- Apple: [Certificates overview](https://developer.apple.com/help/account/certificates/certificates-overview)
 - Feather: [certificate import screen (source)](https://github.com/claration/feather/blob/31ab6de455f2a6108f6830e343dee826310c03be/Feather/Views/Settings/Certificates/CertificatesAddView.swift)
 
 ## Related

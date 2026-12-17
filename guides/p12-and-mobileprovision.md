@@ -26,7 +26,7 @@ Anyone with the P12 and its password can sign apps with your certificate. Store 
 ## Sources
 
 - Apple: [TN3125: Inside code signing: provisioning profiles](https://developer.apple.com/documentation/technotes/tn3125-inside-code-signing-provisioning-profiles)
-- Apple: [Certificates overview](https://developer.apple.com/support/certificates/)
+- Apple: [Certificates overview](https://developer.apple.com/help/account/certificates/certificates-overview)
 
 ## Related
 
