@@ -39,7 +39,7 @@ Copia y pega en lugar de escribirlo a mano, comprueba el valor en el dispositivo
 
 ## Relacionado
 
-- [How to install IPA files on iPhone](../install-ipa-on-iphone.md) (en inglés)
+- [Cómo instalar archivos IPA en el iPhone](install-ipa-on-iphone.md)
 - [Cómo elegir un certificado de firma para iOS](choose-ios-signing-certificate.md)
 - Ayuda de IPAFuse (en español): [Cómo encontrar el UDID de tu iPhone o iPad](https://ipafuse.com/es/help/get-udid-iphone)
 

@@ -1,6 +1,6 @@
 # AltStore、SideStore、Sideloadly 怎么选
 
-[English](../altstore-vs-sidestore-vs-sideloadly.md)
+[English](../altstore-vs-sidestore-vs-sideloadly.md) · [Español](../es/altstore-vs-sidestore-vs-sideloadly.md)
 
 **简短回答：** 三者都免费，都用你自己的 Apple 账户签名，所以用免费账户时每个应用 7 天过期，同时最多 3 个。**Sideloadly** 在 Mac 或 PC 上安装；**AltStore Classic** 装在 iPhone 上，但要靠电脑上的 AltServer 刷新；**SideStore** 只在首次安装时需要电脑，之后在 iPhone 上通过 Wi-Fi 和 LocalDevVPN 刷新。AltStore PAL 是另一回事：面向欧盟、日本、巴西的官方替代应用市场，只装经过公证的应用。
 

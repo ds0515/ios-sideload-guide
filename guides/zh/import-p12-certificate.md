@@ -1,6 +1,6 @@
 # 怎么导入 P12 证书
 
-[English](../import-p12-certificate.md)
+[English](../import-p12-certificate.md) · [Español](../es/import-p12-certificate.md)
 
 **简短回答：** P12 要和配套的 `.mobileprovision`、P12 密码一起导入**签名工具**（Feather、ESign 等），而不是像描述文件那样在 iPhone“设置”里安装。在“文件”App 里解压交付的 ZIP，在签名工具的证书页面分别选中同一次交付的 `.p12` 和 `.mobileprovision`，输入密码后保存，再确认描述文件里有你的设备。
 

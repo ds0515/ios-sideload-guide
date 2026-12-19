@@ -1,6 +1,6 @@
 # 怎么在 iPhone 上安装 IPA 文件
 
-[English](../install-ipa-on-iphone.md)
+[English](../install-ipa-on-iphone.md) · [Español](../es/install-ipa-on-iphone.md)
 
 **简短回答：** iOS 只安装带有对本设备有效签名的 `.ipa`。在“文件”App 里点 IPA 本身不会有任何反应，你需要一个能签名（或安装已签好副本）的工具。免费路线是用自己的 Apple 账户配合 AltStore Classic、SideStore 或 Sideloadly，代价是每 7 天重签一次。注册了你设备 UDID 的证书可以免去每周重签，但要花钱，而且 Apple 可以撤销。
 

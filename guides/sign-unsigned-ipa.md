@@ -1,6 +1,6 @@
 # How to Sign an Unsigned IPA
 
-[中文](zh/sign-unsigned-ipa.md)
+[中文](zh/sign-unsigned-ipa.md) · [Español](es/sign-unsigned-ipa.md)
 
 **Short answer:** An unsigned (or "fakesigned") IPA cannot be installed until it is signed with a certificate and a provisioning profile that include your device. Free: let AltStore Classic, SideStore or Sideloadly sign it with your Apple Account (valid 7 days). With a P12 + mobileprovision: sign it on the iPhone with Feather or ESign, or on a computer with an open-source tool such as zsign. Signing cannot fix an encrypted App Store IPA.
 

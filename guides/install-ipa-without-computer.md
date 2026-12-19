@@ -1,6 +1,6 @@
 # How to Install an IPA Without a Computer
 
-[中文](zh/install-ipa-without-computer.md)
+[中文](zh/install-ipa-without-computer.md) · [Español](es/install-ipa-without-computer.md)
 
 **Short answer:** There is no fully free way to sideload an arbitrary IPA without ever touching a computer. The closest free option is SideStore: it needs a computer once for setup, then signs and refreshes apps on the iPhone over Wi-Fi every 7 days. In the EU, Japan and Brazil, notarized apps can be installed from alternative marketplaces such as AltStore PAL with no computer. The no-computer route for any IPA is an on-device signer (Feather, ESign) plus a certificate that includes your UDID, which is paid.
 

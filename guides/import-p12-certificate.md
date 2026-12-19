@@ -1,6 +1,6 @@
 # How to Import P12 Certificates
 
-[中文](zh/import-p12-certificate.md)
+[中文](zh/import-p12-certificate.md) · [Español](es/import-p12-certificate.md)
 
 **Short answer:** A P12 is imported into a **signing app** (Feather, ESign and similar) together with its matching `.mobileprovision` and the P12 password. It is not installed through iPhone Settings like a configuration profile. Unzip the delivery in the Files app, choose the `.p12` and the `.mobileprovision` from the same delivery in the signer's certificate screen, enter the password and save. Then confirm that the profile lists your device.
 

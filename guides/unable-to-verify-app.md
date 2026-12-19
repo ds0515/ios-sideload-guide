@@ -1,6 +1,6 @@
 # How to Fix "Unable to Verify App" on iPhone
 
-[中文](zh/unable-to-verify-app.md)
+[中文](zh/unable-to-verify-app.md) · [Español](es/unable-to-verify-app.md)
 
 **Short answer:** iOS could not confirm that the app's certificate is still valid for this device. Connect to the internet, set the date and time automatically, and reopen the app. If every app from the same certificate fails, the certificate is probably revoked or expired and needs replacing. If only one app fails, re-sign it from the original IPA. Turning on Developer Mode or trusting a developer does not fix a revoked certificate.
 

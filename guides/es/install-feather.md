@@ -13,7 +13,7 @@ Tienes un certificado (P12 + mobileprovision + contraseña) que incluye el UDID 
 ## Antes de empezar
 
 - `certificate.p12`, su contraseña y el `profile.mobileprovision` correspondiente, todos de la misma entrega.
-- El perfil incluye el UDID de tu dispositivo. Si no estás seguro, compruébalo con [What's inside a provisioning profile?](../whats-inside-a-provisioning-profile.md) (en inglés).
+- El perfil incluye el UDID de tu dispositivo. Si no estás seguro, compruébalo con [¿Qué hay dentro de un perfil de aprovisionamiento (.mobileprovision)?](whats-inside-a-provisioning-profile.md).
 - La última versión de `Feather.ipa` desde <https://github.com/claration/feather/releases>. Descárgalo solo de ahí: una copia modificada podría hacer cualquier cosa con el certificado que importes después.
 
 ## Elige una forma de firmar Feather
@@ -49,7 +49,7 @@ La propia wiki de Feather muestra un firmador web que recibe el `.p12`, el `.mob
 
 ### D. Primero con AltStore o SideStore
 
-Feather publica una fuente de AltStore (enlazada en su README). Al añadirla en AltStore Classic o SideStore se instala Feather firmado con tu cuenta de Apple gratuita, así que Feather sigue necesitando la renovación cada 7 días. Dentro de Feather puedes importar tu certificado y firmar otras apps con él. Consulta [AltStore vs SideStore vs Sideloadly](../altstore-vs-sidestore-vs-sideloadly.md) (en inglés).
+Feather publica una fuente de AltStore (enlazada en su README). Al añadirla en AltStore Classic o SideStore se instala Feather firmado con tu cuenta de Apple gratuita, así que Feather sigue necesitando la renovación cada 7 días. Dentro de Feather puedes importar tu certificado y firmar otras apps con él. Consulta [AltStore vs SideStore vs Sideloadly](altstore-vs-sidestore-vs-sideloadly.md).
 
 ## Después de instalar
 
@@ -59,8 +59,8 @@ Feather publica una fuente de AltStore (enlazada en su README). Al añadirla en 
 
 ## Si no funciona
 
-- **«No se puede instalar» o «no se ha podido verificar su integridad»**: el perfil no incluye el UDID de este dispositivo, el P12 y el perfil son de entregas distintas o el certificado se ha revocado. Consulta [iOS signing and install errors: quick lookup](../signing-errors-quick-lookup.md) (en inglés).
-- **Feather se instala pero se cierra nada más abrirlo**: normalmente el Modo de desarrollador está desactivado o el certificado se ha revocado. Consulta [My certificate was revoked. What now?](../certificate-revoked.md) (en inglés).
+- **«No se puede instalar» o «no se ha podido verificar su integridad»**: el perfil no incluye el UDID de este dispositivo, el P12 y el perfil son de entregas distintas o el certificado se ha revocado. Consulta [Errores de firma e instalación en iOS: consulta rápida](signing-errors-quick-lookup.md).
+- **Feather se instala pero se cierra nada más abrirlo**: normalmente el Modo de desarrollador está desactivado o el certificado se ha revocado. Consulta [Mi certificado de firma de iOS se ha revocado. ¿Y ahora qué?](certificate-revoked.md).
 - **Las apps firmadas en Feather se quedan en «Ready»**: es el servidor de instalación de Feather, no tu certificado. La wiki de Feather lo explica en [Troubleshooting](https://github.com/claration/feather/wiki/Troubleshooting).
 
 ## Límites y riesgos
@@ -79,7 +79,7 @@ Feather publica una fuente de AltStore (enlazada en su README). Al añadirla en 
 ## Relacionado
 
 - [Cómo importar certificados en Feather](import-certificate-feather.md)
-- [What are P12 and mobileprovision files?](../p12-and-mobileprovision.md) (en inglés)
-- Ayuda de IPAFuse: [Cómo importar un certificado P12 en Feather](https://ipafuse.com/es/help/import-certificate-feather)
+- [¿Qué son los archivos P12 y mobileprovision?](p12-and-mobileprovision.md)
+- Ayuda de IPAFuse: [Certificado para Feather: qué es y cómo conseguir uno](https://ipafuse.com/es/help/feather-certificate)
 
 _Última actualización: 2026-12-19_

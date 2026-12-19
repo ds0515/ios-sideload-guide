@@ -1,6 +1,6 @@
 # What's Inside a Provisioning Profile (.mobileprovision)?
 
-[中文](zh/whats-inside-a-provisioning-profile.md)
+[中文](zh/whats-inside-a-provisioning-profile.md) · [Español](es/whats-inside-a-provisioning-profile.md)
 
 **Short answer:** A `.mobileprovision` file is a signed property list wrapped in a CMS signature. It ties together five things: who may sign (certificates), what app (App ID), where it may run (device UDIDs), until when (`ExpirationDate`), and which capabilities are allowed (entitlements). iOS checks all five when an app is installed or launched, which is why a profile mismatch can fail at any of these points.
 

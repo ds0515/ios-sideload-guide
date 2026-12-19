@@ -1,6 +1,6 @@
 # How to Install IPA Files on iPhone
 
-[中文](zh/install-ipa-on-iphone.md)
+[中文](zh/install-ipa-on-iphone.md) · [Español](es/install-ipa-on-iphone.md)
 
 **Short answer:** iOS only installs an `.ipa` file that carries a valid signature for your device. Tapping an IPA in the Files app does nothing on its own. You need a tool that signs the file (or installs an already-signed copy): the free route is AltStore Classic, SideStore or Sideloadly with your own Apple Account, which means re-signing every 7 days. A certificate registered to your device's UDID removes the weekly refresh but costs money and can be revoked by Apple.
 

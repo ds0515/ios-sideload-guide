@@ -51,11 +51,11 @@ Abre **Get Info** del certificado. Donde esté disponible, mira **Expires**, **R
 
 ## Alternativa gratuita
 
-Feather necesita un certificado del Apple Developer Program. Si no tienes ninguno y no quieres pagar, usa una herramienta con cuenta de Apple gratuita (SideStore, AltStore Classic o Sideloadly) y acepta la renovación cada 7 días. Consulta [AltStore vs SideStore vs Sideloadly](../altstore-vs-sidestore-vs-sideloadly.md) (en inglés).
+Feather necesita un certificado del Apple Developer Program. Si no tienes ninguno y no quieres pagar, usa una herramienta con cuenta de Apple gratuita (SideStore, AltStore Classic o Sideloadly) y acepta la renovación cada 7 días. Consulta [AltStore vs SideStore vs Sideloadly](altstore-vs-sidestore-vs-sideloadly.md).
 
 ## Cuándo encaja una opción de pago
 
-Feather es la herramienta adecuada cuando tienes un P12 y un perfil que incluyen tu UDID, ya sea de tu propia membresía de desarrollador o de un proveedor. Consulta [How to choose an iOS signing certificate](../choose-ios-signing-certificate.md) (en inglés).
+Feather es la herramienta adecuada cuando tienes un P12 y un perfil que incluyen tu UDID, ya sea de tu propia membresía de desarrollador o de un proveedor. Consulta [Cómo elegir un certificado de firma para iOS](choose-ios-signing-certificate.md).
 
 ## Límites y riesgos
 
@@ -78,8 +78,8 @@ Feather es la herramienta adecuada cuando tienes un P12 y un perfil que incluyen
 ## Relacionado
 
 - [Cómo instalar Feather con tu propio certificado](install-feather.md)
-- [How to import P12 certificates](../import-p12-certificate.md) (en inglés)
-- [How to update a sideloaded app](../update-sideloaded-app.md) (en inglés)
+- [Cómo importar certificados P12](import-p12-certificate.md)
+- [Cómo actualizar una app instalada por sideload](update-sideloaded-app.md)
 - Ayuda de IPAFuse: [Cómo importar un certificado P12 en Feather](https://ipafuse.com/es/help/import-certificate-feather)
 
 _Última actualización: 2026-12-19_

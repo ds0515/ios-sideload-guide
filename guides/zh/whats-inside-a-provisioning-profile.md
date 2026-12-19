@@ -1,6 +1,6 @@
 # 描述文件（.mobileprovision）里面有什么
 
-[English](../whats-inside-a-provisioning-profile.md)
+[English](../whats-inside-a-provisioning-profile.md) · [Español](../es/whats-inside-a-provisioning-profile.md)
 
 **简短回答：** `.mobileprovision` 是一个包在 CMS 签名里的属性列表（plist）。它把五件事绑在一起：谁可以签名（证书）、什么应用（App ID）、在哪台设备上能跑（设备 UDID）、到什么时候（`ExpirationDate`）、允许哪些能力（entitlements）。iOS 在安装和启动时会把这五项都检查一遍，所以描述文件的问题可能在其中任何一环暴露出来。
 

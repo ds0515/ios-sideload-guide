@@ -1,6 +1,6 @@
 # iPhone 提示“无法验证 App”怎么解决
 
-[English](../unable-to-verify-app.md)
+[English](../unable-to-verify-app.md) · [Español](../es/unable-to-verify-app.md)
 
 **简短回答：** iOS 无法确认这个应用的证书对本设备仍然有效。先联网、把日期与时间设为自动，再重新打开应用。如果同一张证书签的应用全都打不开，证书很可能已被撤销或过期，需要更换；如果只有一个应用打不开，用原始 IPA 重新签名。开启开发者模式或信任开发者都修复不了已撤销的证书。
 

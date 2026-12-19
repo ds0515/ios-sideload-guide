@@ -1,6 +1,6 @@
 # iOS 签名与安装错误速查表
 
-[English](../signing-errors-quick-lookup.md)
+[English](../signing-errors-quick-lookup.md) · [Español](../es/signing-errors-quick-lookup.md)
 
 **简短回答：** 绝大多数签名和安装失败集中在四个阶段——安装、首次打开、用着用着失效、签名工具报错。下表把每条常见提示对应到最可能的原因和第一步该做什么。同一份参考的完整可搜索版本（每条都带来源）在 [ipafuse.com/zh/tools/signing-errors](https://ipafuse.com/zh/tools/signing-errors)，免费使用。
 

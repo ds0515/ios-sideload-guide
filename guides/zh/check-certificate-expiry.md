@@ -1,6 +1,6 @@
 # 怎么查看 iOS 签名证书什么时候过期
 
-[English](../check-certificate-expiry.md)
+[English](../check-certificate-expiry.md) · [Español](../es/check-certificate-expiry.md)
 
 **简短回答：** 决定签名应用什么时候打不开的有两个日期：P12 里证书自身的有效期，以及 mobileprovision 描述文件里的 `ExpirationDate`。应用在两者中**较早**的那个日期失效；此外 Apple 也可能在日期到来之前就把证书撤销。这两个日期可以在签名工具里看、在服务商的订单页里看，也可以直接从文件里读——在 Mac 上用“钥匙串访问”或 `security` 命令。
 

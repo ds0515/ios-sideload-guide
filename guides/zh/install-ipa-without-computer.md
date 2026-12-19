@@ -1,6 +1,6 @@
 # 不用电脑怎么安装 IPA
 
-[English](../install-ipa-without-computer.md)
+[English](../install-ipa-without-computer.md) · [Español](../es/install-ipa-without-computer.md)
 
 **简短回答：** 想完全不碰电脑、又完全免费地侧载任意 IPA，目前没有这样的办法。最接近的免费方案是 SideStore：只在首次安装时需要电脑，之后在 iPhone 上通过 Wi-Fi 每 7 天签名和刷新。在欧盟、日本、巴西，可以不用电脑从 AltStore PAL 等替代应用市场安装经过公证的应用。不用电脑安装任意 IPA 的路线是设备端签名工具（Feather、ESign）加上包含你 UDID 的证书，这是付费的。
 

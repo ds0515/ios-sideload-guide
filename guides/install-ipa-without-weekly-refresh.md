@@ -1,6 +1,6 @@
 # How to Install an IPA Without Weekly Refresh
 
-[中文](zh/install-ipa-without-weekly-refresh.md)
+[中文](zh/install-ipa-without-weekly-refresh.md) · [Español](es/install-ipa-without-weekly-refresh.md)
 
 **Short answer:** The 7-day refresh comes from Apple's free account: its provisioning profiles expire 7 days after they are issued. To stop refreshing every week you need a signature that lasts longer: your own paid Apple Developer Program membership (profiles up to a year), a certificate whose profile includes your UDID, or, for notarized apps in the EU, Japan or Brazil, an alternative marketplace such as AltStore PAL. TrollStore avoids expiry only on a narrow set of old iOS versions.
 

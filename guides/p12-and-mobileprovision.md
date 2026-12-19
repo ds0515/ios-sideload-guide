@@ -1,6 +1,6 @@
 # What are P12 and mobileprovision files?
 
-[中文](zh/p12-and-mobileprovision.md)
+[中文](zh/p12-and-mobileprovision.md) · [Español](es/p12-and-mobileprovision.md)
 
 **Short answer:** A `.p12` file holds a signing certificate and its private key, unlocked with the P12 password. A `.mobileprovision` profile lists which certificate, app identity, capabilities and device UDIDs are allowed. Signing apps such as ESign or Feather need both, and they must come from the same delivery.
 

@@ -1,6 +1,6 @@
 # 不想每周重签怎么装 IPA
 
-[English](../install-ipa-without-weekly-refresh.md)
+[English](../install-ipa-without-weekly-refresh.md) · [Español](../es/install-ipa-without-weekly-refresh.md)
 
 **简短回答：** 7 天重签来自 Apple 免费账户：它的描述文件签发 7 天后过期。想不再每周重签，就需要更长效的签名：自己的付费 Apple Developer Program 会员（描述文件最长一年）、描述文件包含你 UDID 的证书，或者（仅限欧盟、日本、巴西的已公证应用）AltStore PAL 这类替代应用市场。TrollStore 只在很窄的一批旧 iOS 版本上能免过期。
 

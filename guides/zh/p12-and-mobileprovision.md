@@ -1,6 +1,6 @@
 # P12 和 mobileprovision 是什么
 
-[English](../p12-and-mobileprovision.md)
+[English](../p12-and-mobileprovision.md) · [Español](../es/p12-and-mobileprovision.md)
 
 **简短回答：** `.p12` 文件里是签名证书和它的私钥，用 P12 密码解锁。`.mobileprovision` 描述文件列出允许使用的证书、应用身份、能力（权限）和设备 UDID。ESign、Feather 这类签名工具两个都要，而且必须来自同一次交付。
 

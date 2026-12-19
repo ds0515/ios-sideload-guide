@@ -1,6 +1,6 @@
 # How to Check When an iOS Signing Certificate Expires
 
-[中文](zh/check-certificate-expiry.md)
+[中文](zh/check-certificate-expiry.md) · [Español](es/check-certificate-expiry.md)
 
 **Short answer:** Two dates decide when a signed app stops opening: the validity period of the certificate inside the P12, and the `ExpirationDate` inside the mobileprovision profile. Apps stop at the **earlier** of the two, and Apple can also revoke a certificate before either date arrives. You can read both dates in your signing app, on your provider's order page, or directly from the files — on a Mac with Keychain Access or the `security` command.
 

@@ -1,6 +1,6 @@
 # 怎么给未签名的 IPA 签名
 
-[English](../sign-unsigned-ipa.md)
+[English](../sign-unsigned-ipa.md) · [Español](../es/sign-unsigned-ipa.md)
 
 **简短回答：** 未签名（或“假签名 fakesigned”）的 IPA 必须用包含你设备的证书和描述文件签名后才能安装。免费：让 AltStore Classic、SideStore 或 Sideloadly 用你的 Apple 账户签名（有效 7 天）。有 P12 + mobileprovision：在 iPhone 上用 Feather 或 ESign 签，或在电脑上用 zsign 这类开源工具签。签名救不了加密的 App Store IPA。
 

@@ -1,6 +1,6 @@
 # iOS Signing and Install Errors: A Quick Lookup
 
-[中文](zh/signing-errors-quick-lookup.md)
+[中文](zh/signing-errors-quick-lookup.md) · [Español](es/signing-errors-quick-lookup.md)
 
 **Short answer:** Most signing and install failures fall into four stages — install, first launch, stops working later, and signing-tool errors. The table below maps each common message to its most likely cause and the first thing to check. A searchable version of the same reference, with sources for every entry, is available free at [ipafuse.com/en/tools/signing-errors](https://ipafuse.com/en/tools/signing-errors).
 

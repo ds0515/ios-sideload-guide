@@ -1,6 +1,6 @@
 # 侧载应用怎么更新
 
-[English](../update-sideloaded-app.md)
+[English](../update-sideloaded-app.md) · [Español](../es/update-sideloaded-app.md)
 
 **简短回答：** 用和上次相同的方式签名新版 IPA，**不要先删除**旧应用，直接覆盖安装。新副本的 Bundle ID 相同时，iOS 会保留应用数据。如果 Bundle ID 变了（有些工具会故意改），iOS 会装出第二个独立的应用，旧数据不会转过去。更新前先备份重要数据。
 

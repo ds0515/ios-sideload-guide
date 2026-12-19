@@ -1,6 +1,6 @@
 # How to Update a Sideloaded App
 
-[中文](zh/update-sideloaded-app.md)
+[中文](zh/update-sideloaded-app.md) · [Español](es/update-sideloaded-app.md)
 
 **Short answer:** Sign the new IPA with the same method and install it over the existing app **without deleting it first**. iOS keeps the app's data when the new copy has the same bundle identifier. If the bundle identifier changes (some tools change it on purpose), iOS installs a second, separate app and the old data does not move. Back up anything important before you update.
 

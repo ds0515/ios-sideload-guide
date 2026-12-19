@@ -23,7 +23,7 @@ El Enterprise Program de Apple es para organizaciones que distribuyen apps propi
 
 ## Cómo decidir
 
-1. ¿Puedes renovar cada semana con un ordenador o por Wi-Fi, y te bastan 3 apps o menos? Usa la vía **gratuita** ([comparativa, en inglés](../altstore-vs-sidestore-vs-sideloadly.md)).
+1. ¿Puedes renovar cada semana con un ordenador o por Wi-Fi, y te bastan 3 apps o menos? Usa la vía **gratuita** ([AltStore vs SideStore vs Sideloadly](altstore-vs-sidestore-vs-sideloadly.md)).
 2. ¿Te sientes cómodo creando y gestionando una cuenta de desarrollador, o necesitas varios dispositivos? **Apple Developer Program**.
 3. ¿Un solo dispositivo, sin ordenador y sin cuenta de desarrollador? Un **certificado para un dispositivo** de un proveedor.
 4. ¿Te ofrecen un certificado barato que exige confiar en un desarrollador empresarial? Es un certificado empresarial compartido. Cuenta con revocaciones.
@@ -63,9 +63,9 @@ Estas guías las mantiene el equipo de soporte de IPAFuse. IPAFuse es un servici
 
 ## Relacionado
 
-- [How to install an IPA without weekly refresh](../install-ipa-without-weekly-refresh.md) (en inglés)
+- [Cómo instalar un IPA sin renovación semanal](install-ipa-without-weekly-refresh.md)
 - [Mi certificado de firma de iOS se ha revocado. ¿Y ahora qué?](certificate-revoked.md)
 - [¿Cómo encuentro el UDID de mi iPhone?](find-iphone-udid.md)
-- Ayuda de IPAFuse: [Certificados empresariales vs. de desarrollador vs. ad hoc](https://ipafuse.com/es/help/enterprise-vs-developer-certificate); en inglés: [Is it safe to buy an iOS certificate?](https://ipafuse.com/en/help/is-it-safe-to-buy-ios-certificate), [Revoke warranty explained](https://ipafuse.com/en/help/revoke-warranty-explained)
+- Ayuda de IPAFuse: [¿Es seguro comprar un certificado de iOS?](https://ipafuse.com/es/help/is-it-safe-to-buy-ios-certificate), [¿Qué es la garantía ante revocación?](https://ipafuse.com/es/help/revoke-warranty-explained), [Certificados empresariales vs. de desarrollador vs. ad hoc](https://ipafuse.com/es/help/enterprise-vs-developer-certificate)
 
 _Última actualización: 2026-12-19_

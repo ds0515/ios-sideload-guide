@@ -1,6 +1,6 @@
 # AltStore vs SideStore vs Sideloadly
 
-[中文](zh/altstore-vs-sidestore-vs-sideloadly.md)
+[中文](zh/altstore-vs-sidestore-vs-sideloadly.md) · [Español](es/altstore-vs-sidestore-vs-sideloadly.md)
 
 **Short answer:** All three are free and sign apps with your own Apple Account, so with a free account every app expires after 7 days and you can run 3 at a time. **Sideloadly** installs from a Mac or PC. **AltStore Classic** lives on the iPhone but refreshes through AltServer on your computer. **SideStore** needs a computer only for setup, then refreshes on the iPhone over Wi-Fi with LocalDevVPN. AltStore PAL is a different product: an official marketplace for notarized apps in the EU, Japan and Brazil.
 

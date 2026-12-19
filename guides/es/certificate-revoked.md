@@ -25,7 +25,7 @@ Ningún servicio puede impedir que Apple revoque un certificado. Compara las con
 
 ## Nota sobre la vía gratuita
 
-Las apps firmadas con una cuenta de Apple gratuita no se «revocan» a los 7 días; simplemente caduca su perfil. Renuévalas o vuelve a firmarlas en AltStore, SideStore o Sideloadly. Consulta [AltStore vs SideStore vs Sideloadly](../altstore-vs-sidestore-vs-sideloadly.md) (en inglés).
+Las apps firmadas con una cuenta de Apple gratuita no se «revocan» a los 7 días; simplemente caduca su perfil. Renuévalas o vuelve a firmarlas en AltStore, SideStore o Sideloadly. Consulta [AltStore vs SideStore vs Sideloadly](altstore-vs-sidestore-vs-sideloadly.md).
 
 ## Fuentes
 
@@ -34,8 +34,8 @@ Las apps firmadas con una cuenta de Apple gratuita no se «revocan» a los 7 dí
 
 ## Relacionado
 
-- [How to fix "Unable to Verify App"](../unable-to-verify-app.md) (en inglés)
-- [How to update a sideloaded app](../update-sideloaded-app.md) (en inglés)
+- [Cómo solucionar «No se puede verificar la app» en el iPhone](unable-to-verify-app.md)
+- [Cómo actualizar una app instalada por sideload](update-sideloaded-app.md)
 - [Cómo elegir un certificado de firma para iOS](choose-ios-signing-certificate.md)
 - Ayuda de IPAFuse (en español): [¿Certificado de iOS revocado? Qué hacer a continuación](https://ipafuse.com/es/help/ios-certificate-revoked)
 
