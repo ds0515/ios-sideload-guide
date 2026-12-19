@@ -12,7 +12,7 @@ You have Feather installed and a certificate (P12 + mobileprovision + password),
 
 ## About Feather
 
-Feather is a free, open-source (GPL-3.0) on-device app manager and installer that signs apps with certificates from the Apple Developer Program. It does not include a certificate, and it is itself an IPA that must be installed with a valid signature first. Get it from its [GitHub repository](https://github.com/claration/feather) or a method its developer documents.
+Feather is a free, open-source (GPL-3.0) on-device app manager and installer that signs apps with certificates from the Apple Developer Program. It does not include a certificate, and it is itself an IPA that must be installed with a valid signature first. Get it from its [GitHub repository](https://github.com/claration/feather); if it is not installed yet, see [How to install Feather with your own certificate](install-feather.md).
 
 ## Before you start
 
@@ -42,6 +42,12 @@ Open the certificate's **Get Info**. Where available, look at **Expires**, **Rev
 4. Tap **Start Signing** and wait for the result.
 5. Find the output under **Signed** and install it. Signing and installing are separate steps.
 6. On iOS 16 and later, iOS may ask you to enable Developer Mode. There is no developer to trust for a certificate registered to your UDID.
+
+## If the import fails
+
+- **Password error**: copy the password from the text file that came with the certificate instead of typing it, and check for a trailing space or a lookalike character. The password belongs to this P12 only; a password from another delivery will not work.
+- **Save stays disabled**: one of the two files was not picked, or the file is still inside the ZIP. Unzip it in Files first.
+- **Import succeeds but signed apps will not install**: the P12 and profile are from different deliveries, or the profile does not include this device's UDID. Check **Provisioned Devices** in **Get Info**.
 
 ## Free alternative
 
@@ -75,4 +81,4 @@ Feather is the right tool once you have a P12 and profile that include your UDID
 - [How to update a sideloaded app](update-sideloaded-app.md)
 - IPAFuse help: [Import a certificate into Feather](https://ipafuse.com/en/help/import-certificate-feather)
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-19_
