@@ -1,6 +1,6 @@
 # 怎么选择 iOS 签名证书
 
-[English](../choose-ios-signing-certificate.md)
+[English](../choose-ios-signing-certificate.md) · [Español](../es/choose-ios-signing-certificate.md)
 
 **简短回答：** 先考虑免费方案：如果能接受每 7 天重签、最多 3 个应用，就用自己的 Apple 账户配合 AltStore Classic、SideStore 或 Sideloadly。不能接受的话，最稳的付费方案是自己的 Apple Developer Program 会员；不想自己管开发者账户的人，可以选服务商的单设备证书。个人侧载不要用共享企业证书：它掉签频繁，而且本来是给机构内部应用用的。
 

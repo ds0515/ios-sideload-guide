@@ -1,6 +1,6 @@
 # How do I find my iPhone UDID?
 
-[中文](zh/find-iphone-udid.md)
+[中文](zh/find-iphone-udid.md) · [Español](es/find-iphone-udid.md)
 
 **Short answer:** iOS does not show the UDID in Settings. On the device itself, open a UDID capture page in Safari, download the configuration profile and install it from Settings; the page then shows the UDID. Without a profile, connect the device to a Mac and read it in Finder.
 

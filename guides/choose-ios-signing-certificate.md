@@ -1,6 +1,6 @@
 # How to Choose an iOS Signing Certificate
 
-[中文](zh/choose-ios-signing-certificate.md)
+[中文](zh/choose-ios-signing-certificate.md) · [Español](es/choose-ios-signing-certificate.md)
 
 **Short answer:** Start with the free option: your own Apple Account through AltStore Classic, SideStore or Sideloadly, if you can live with re-signing every 7 days and 3 apps. If not, the most robust paid option is your own Apple Developer Program membership. A one-device certificate from a provider suits people who do not want to run a developer account. Avoid shared enterprise certificates for personal sideloading: they are revoked often and are meant for an organization's internal apps.
 

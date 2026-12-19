@@ -1,6 +1,6 @@
 # My iOS signing certificate was revoked. What now?
 
-[中文](zh/certificate-revoked.md)
+[中文](zh/certificate-revoked.md) · [Español](es/certificate-revoked.md)
 
 **Short answer:** A revoked certificate cannot be restored. Apple has stopped trusting it, so every app signed with it fails. Keep your original IPA files, confirm the revocation with your provider, get a new certificate (many providers replace it free within a warranty period) and re-sign your apps with the new pair.
 

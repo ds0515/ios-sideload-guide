@@ -1,6 +1,6 @@
 # iOS 签名证书被撤销（掉签）了怎么办
 
-[English](../certificate-revoked.md)
+[English](../certificate-revoked.md) · [Español](../es/certificate-revoked.md)
 
 **简短回答：** 被撤销的证书无法恢复。Apple 已经不再信任它，所以用它签的所有应用都会失效。保留原始 IPA，向证书提供方确认是否已撤销，换一张新证书（很多服务商在保障期内免费补发），再用新的一对文件重新签名。
 
