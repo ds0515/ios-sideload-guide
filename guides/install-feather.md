@@ -1,6 +1,6 @@
 # How to Install Feather on iPhone with Your Own Certificate
 
-[中文](zh/install-feather.md)
+[中文](zh/install-feather.md) · [Español](es/install-feather.md)
 
 **Short answer:** Feather is itself an IPA, so it has to be signed before it can sign anything else. Download `Feather.ipa` from its [releases page](https://github.com/claration/feather/releases), then sign it once with your `.p12` and `.mobileprovision` using any signer you already trust: another on-device signer, `zsign` on a computer, or a web signer. Install the signed copy, turn on Developer Mode if iOS asks, open Feather and import the same certificate in **Settings > Certificates**.
 

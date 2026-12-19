@@ -15,14 +15,14 @@ With a free Apple Account, Apple limits you to 3 apps per device and the apps ex
 
 ## Guides
 
-| Question | Short answer | 中文 |
+| Question | Short answer | Other languages |
 |----------|--------------|------|
 | [How do I install IPA files on iPhone?](guides/install-ipa-on-iphone.md) | Sign it for your device first: free with AltStore, SideStore or Sideloadly (7 days), or with a certificate. | [中文](guides/zh/install-ipa-on-iphone.md) |
 | [How do I sign an unsigned IPA?](guides/sign-unsigned-ipa.md) | Let a free tool sign it with your Apple Account, or use a P12 + profile in Feather or zsign. Encrypted IPAs cannot be re-signed. | [中文](guides/zh/sign-unsigned-ipa.md) |
 | [How do I install an IPA without a computer?](guides/install-ipa-without-computer.md) | SideStore needs a computer once; fully computer-free needs a certificate and an on-device signer. | [中文](guides/zh/install-ipa-without-computer.md) |
 | [How do I import a P12 certificate?](guides/import-p12-certificate.md) | Import the P12, its password and the matching profile inside a signing app, not in Settings. | [中文](guides/zh/import-p12-certificate.md) |
-| [How do I import a certificate into Feather?](guides/import-certificate-feather.md) | Settings > Certificates > +, pick both files, enter the password, Save. | [中文](guides/zh/import-certificate-feather.md) |
-| [How do I install Feather itself?](guides/install-feather.md) | Sign `Feather.ipa` once with your P12 + profile (another signer, zsign, or a web signer you trust), install it, then import the same certificate. | [中文](guides/zh/install-feather.md) |
+| [How do I import a certificate into Feather?](guides/import-certificate-feather.md) | Settings > Certificates > +, pick both files, enter the password, Save. | [中文](guides/zh/import-certificate-feather.md) · [Español](guides/es/import-certificate-feather.md) |
+| [How do I install Feather itself?](guides/install-feather.md) | Sign `Feather.ipa` once with your P12 + profile (another signer, zsign, or a web signer you trust), install it, then import the same certificate. | [中文](guides/zh/install-feather.md) · [Español](guides/es/install-feather.md) |
 | [AltStore vs SideStore vs Sideloadly](guides/altstore-vs-sidestore-vs-sideloadly.md) | All free with a 7-day limit; they differ in how much they need a computer. | [中文](guides/zh/altstore-vs-sidestore-vs-sideloadly.md) |
 | [How do I install an IPA without weekly refresh?](guides/install-ipa-without-weekly-refresh.md) | Use a longer-lasting signature: your own developer account, a certificate for your UDID, or AltStore PAL where available. | [中文](guides/zh/install-ipa-without-weekly-refresh.md) |
 | [How do I update a sideloaded app?](guides/update-sideloaded-app.md) | Sign the new IPA the same way and install over the old app without deleting it; keep the bundle ID. | [中文](guides/zh/update-sideloaded-app.md) |

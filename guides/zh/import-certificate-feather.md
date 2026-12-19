@@ -1,6 +1,6 @@
 # 怎么把证书导入 Feather
 
-[English](../import-certificate-feather.md)
+[English](../import-certificate-feather.md) · [Español](../es/import-certificate-feather.md)
 
 **简短回答：** 在 Feather 里打开 **Settings > Certificates**，点 **+**，用 **Import Certificate File** 选 `.p12`，用 **Import Provisioning File** 选 `.mobileprovision`，输入 P12 密码后点 **Save**。然后在 **Library** 导入 IPA，选择 **Sign**，确认所选证书，点 **Start Signing**，再安装出现在 **Signed** 下的副本。
 

@@ -1,6 +1,6 @@
 # 怎么用自己的证书在 iPhone 上安装 Feather
 
-[English](../install-feather.md)
+[English](../install-feather.md) · [Español](../es/install-feather.md)
 
 **简短回答：** Feather 本身也是一个 IPA，要先签好名才能装上，之后才能用它签别的应用。先从它的 [releases 页面](https://github.com/claration/feather/releases)下载 `Feather.ipa`，再用你已经信任的任意一种签名工具，拿你的 `.p12` 和 `.mobileprovision` 签一次：可以是另一个设备端签名工具、电脑上的 `zsign`，或者网页签名。装好签名后的副本，iOS 提示时打开开发者模式，然后打开 Feather，在 **Settings > Certificates** 里导入同一套证书。
 

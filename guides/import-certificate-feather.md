@@ -1,6 +1,6 @@
 # How to Import Certificates into Feather
 
-[中文](zh/import-certificate-feather.md)
+[中文](zh/import-certificate-feather.md) · [Español](es/import-certificate-feather.md)
 
 **Short answer:** In Feather, open **Settings > Certificates**, tap **+**, choose **Import Certificate File** for the `.p12` and **Import Provisioning File** for the `.mobileprovision`, enter the P12 password and tap **Save**. Then import an IPA under **Library**, choose **Sign**, check the selected certificate, tap **Start Signing** and install the copy that appears under **Signed**.
 
